@@ -29,13 +29,16 @@ PyTorch · Optuna · cross-validation · uncertainty estimation
 
 ### Predicting tomorrow's temperature in Vancouver
 
-Can a model forecast the temperature 24 hours ahead better than simply assuming
-it stays as it is now? I trained LightGBM models on hourly weather data. They
-beat that baseline on the test period (RMSE 2.15 K vs. 2.28 K).
+I trained a LightGBM model on hourly weather observations to predict how much Vancouver’s temperature will change over the next 24 hours.
+Across 8,876 forecasts in a held-out test period, the model beat all three baselines. 
+It achieved an RMSE of 2.09 K, an 8.25% reduction compared with using the current temperature as the forecast (2.28 K).
 
-LightGBM · time series · baseline comparison
+I also compared forecast errors by hour and month, tested forecast horizons from 6 to 48 hours, and used a day-level bootstrap 
+to estimate uncertainty in the 24-hour improvement.
 
-[View the code and results](LINK-TO-VANCOUVER-REPO)
+LightGBM · Time series forecasting · Model evaluation
+
+[View the code and results](https://github.com/amanda99sa/vancouver-weather-forecast)
 
 ## Contact
 
