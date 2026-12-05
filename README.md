@@ -1,21 +1,42 @@
-## Über mich
+## About me
 
-Hallo, ich bin Amanda. In meiner Masterarbeit in Astrophysik an der
-Universität Bonn bin ich einer Frage nachgegangen: Kann man einem
-Galaxienhaufen auf einem Röntgenbild ansehen, wie früh er entstanden ist?
+Hello fellow reader, and welcome to my portfolio! My name is Amanda Sabovic, a recent astrophysics graduate from the University of Bonn.
+I'm interested in machine learning and statistical analysis, and my master's thesis
+brought them together around one question: can we tell how early a galaxy cluster
+formed just from its X-ray image?
 
-Dafür habe ich mit Python und PyTorch ein neuronales Netz trainiert.
-In meinem zweiten Projekt geht es um etwas Alltäglicheres: Wie gut lässt
-sich die Temperatur in Vancouver für morgen vorhersagen?
+I'm looking for a data science role in the Bonn/Köln area.
 
-## Meine Projekte
+*Astrophysikerin (Universität Bonn), auf der Suche
+nach einer Position im Bereich Data Science / Machine Learning im Raum Bonn/Köln.*
 
-### Galaxienhaufen auf Röntgenbildern
-Für meine Masterarbeit habe ich 1.800 simulierte Röntgenbilder von
-600 Galaxienhaufen untersucht. Ich wollte wissen, welche Hinweise die
-Bilder auf die Entstehungsgeschichte der Haufen enthalten.
+**Tools:** Python, PyTorch, scikit-learn, LightGBM, Optuna, pandas, NumPy, Matplotlib, Git
 
-### Temperaturprognose für Vancouver
-Mit LightGBM sage ich die Temperatur 24 Stunden im Voraus vorher.
-Als Vergleich nutze ich eine einfache Annahme: Morgen um diese Uhrzeit
-ist es genauso warm wie heute.
+## My projects
+
+### Galaxy clusters in X-ray images (master's thesis)
+
+I investigated how well a neural network can recover several measures of a
+galaxy cluster's formation history, such as how early it reached half of its
+final mass (z50) or how fast it grew, from simulated X-ray images together with
+its mass and radius. Using z50 as the main example, the model reduced the
+prediction error by about 25% compared with an estimate based on mass alone in
+four of the five mass ranges I studied.
+
+PyTorch · Optuna · cross-validation · uncertainty estimation
+
+[View the code and results](https://github.com/amanda99sa/galaxy-cluster-formation-cnn)
+
+### Predicting tomorrow's temperature in Vancouver
+
+Can a model forecast the temperature 24 hours ahead better than simply assuming
+it stays as it is now? I trained LightGBM models on hourly weather data. They
+beat that baseline on the test period (RMSE 2.15 K vs. 2.28 K).
+
+LightGBM · time series · baseline comparison
+
+[View the code and results](LINK-TO-VANCOUVER-REPO)
+
+## Contact
+
+[LinkedIn](YOUR-LINK) · [email](mailto:YOUR-EMAIL)
