@@ -1,5 +1,3 @@
-<img src="./Github_pb.jpeg" alt="Amanda Sabovic" width="180">
-
 ## Über mich
 
 Hallo, ich bin Amanda. In meiner Masterarbeit in Astrophysik an der
