@@ -1,6 +1,6 @@
 ## About me
 
-Hello fellow reader, and welcome to my portfolio! My name is Amanda Šabovic´, a recent astrophysics graduate from the University of Bonn.
+Hello fellow readers, and welcome to my portfolio! My name is Amanda Šabovic´, a recent astrophysics graduate from the University of Bonn.
 I'm interested in machine learning and statistical analysis, and my master's thesis
 brought them together around one question: can we tell how early a galaxy cluster
 formed just from its X-ray image?
@@ -39,4 +39,4 @@ LightGBM · time series · baseline comparison
 
 ## Contact
 
-[LinkedIn](YOUR-LINK) · [email](mailto:YOUR-EMAIL)
+[LinkedIn](https://www.linkedin.com/in/amanda-%C5%A1abovi%C4%87-426790215) · [email](mailto:s.amanda99@hotmail.com)
