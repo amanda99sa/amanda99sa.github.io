@@ -1,16 +1,21 @@
 ## About me
 
-Hello fellow readers, and welcome to my portfolio! My name is Amanda Šabovic´, a recent astrophysics graduate from the University of Bonn.
-I'm interested in machine learning and statistical analysis, and my master's thesis
-brought them together around one question: can we tell how early a galaxy cluster
-formed just from its X-ray image?
+Hello, I'm Amanda Šabović, a data scientist with an astrophysics background from the
+University of Bonn. I build and carefully evaluate machine learning models on complex,
+noisy data: from image regression with neural networks to time-series forecasting
+with gradient boosting.
 
-I'm looking for a data science role in the Bonn/Köln area.
+In my master's thesis, I used deep learning to ask whether a neural network can read
+a galaxy cluster's formation history from its X-ray image. My projects follow the same
+approach: clear baselines, validation that avoids leakage, and uncertainty estimates
+alongside the results.
 
-*Astrophysikerin (Universität Bonn), auf der Suche
-nach einer Position im Bereich Data Science / Machine Learning im Raum Bonn/Köln.*
+I'm looking for a data science or machine learning role in the Bonn/Köln area.
 
-**Tools:** Python, PyTorch, scikit-learn, LightGBM, Optuna, pandas, NumPy, Matplotlib, Git
+*Astrophysikerin (Universität Bonn), auf der Suche nach einer Position im Bereich
+Data Science / Machine Learning im Raum Bonn/Köln.*
+
+**Tools:** Python (PyTorch, scikit-learn, LightGBM, Optuna, pandas, NumPy, Matplotlib) · Git
 
 ## My projects
 
