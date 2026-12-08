@@ -15,7 +15,9 @@ I'm looking for a data science or machine learning role in the Bonn/Köln area.
 *Astrophysikerin (Universität Bonn), auf der Suche nach einer Position im Bereich
 Data Science / Machine Learning im Raum Bonn/Köln.*
 
-**Tools:** Python (PyTorch, scikit-learn, LightGBM, Optuna, pandas, NumPy, Matplotlib) · Git
+**Tools:** Python (PyTorch, scikit-learn, LightGBM, Optuna, pandas, NumPy, Matplotlib)  · SQL · Git
+
+**Certification:** Databases and SQL for Data Science with Python (IBM, Coursera)
 
 ## My projects
 
