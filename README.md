@@ -32,7 +32,7 @@ four of the five mass ranges I studied.
 
 PyTorch · Optuna · cross-validation · uncertainty estimation
 
-[View the code and results](https://github.com/amanda99sa/galaxy-cluster-formation-cnn)
+[![Source Code & Results](https://img.shields.io/badge/Source_Code_%26_Results-GitHub-181717?logo=github&logoColor=white)](https://github.com/amanda99sa/galaxy-cluster-formation-cnn)
 
 ### Predicting tomorrow's temperature in Vancouver
 
