@@ -19,6 +19,8 @@ Data Science / Machine Learning im Raum Bonn/Köln.*
 
 **Certification:** Databases and SQL for Data Science with Python (IBM, Coursera)
 
+
+
 ## My projects
 
 ### Galaxy clusters in X-ray images (master's thesis)
