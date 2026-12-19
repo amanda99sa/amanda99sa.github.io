@@ -45,8 +45,14 @@ to estimate uncertainty in the 24-hour improvement.
 
 LightGBM · Time series forecasting · Model evaluation
 
-[View the code and results](https://github.com/amanda99sa/vancouver-weather-forecast)
+**Interactive Dashboard**
 
+Explore historical temperature forecasts, model performance,
+residual analysis, feature importance, and individual
+predictions explained using SHAP.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://vancouver-weather-forecast-myaky4svuu9drfskowmuyq.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?logo=github&logoColor=white)](https://github.com/amanda99sa/vancouver-weather-forecast)
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/amanda-%C5%A1abovi%C4%87-426790215) · [email](mailto:s.amanda99@hotmail.com)
