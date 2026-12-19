@@ -30,7 +30,7 @@ its mass and radius. Using z50 as the main example, the model reduced the
 prediction error by about 25% compared with an estimate based on mass alone in
 four of the five mass ranges I studied.
 
-PyTorch · Optuna · cross-validation · uncertainty estimation
+PyTorch · CNNs · Optuna · Cross-Validation · Uncertainty Estimation
 
 [![Source Code & Results](https://img.shields.io/badge/Source_Code_%26_Results-GitHub-181717?logo=github&logoColor=white)](https://github.com/amanda99sa/galaxy-cluster-formation-cnn)
 
@@ -44,7 +44,7 @@ I evaluated performance across different forecast horizons, analyzed errors by h
 
 The model is deployed through an interactive Streamlit dashboard featuring historical forecasts, residual analysis, feature importance and SHAP-based explanations of individual predictions.
 
-LightGBM · Time series forecasting · Model evaluation
+LightGBM · Time Series Forecasting · Feature Engineering · Model Evaluation · SHAP · Streamlit
 
 
 **Interactive Dashboard**
